@@ -21,8 +21,10 @@ PUT /bills → / user id? Body {userid, description,categoryid,amount,date, even
 PUT /bills/delete → event id, body {activeFlag - false}/ → JSON true/false 
 
 
-##To be discussed:
+## To be discussed:
 
 GET /caps → / user id/ →  budget.handlebars, JSON {categoryid, catName, catCap, calc-spend-for-month})
+
 GET /caps/id -- need to pull every event per categoryid
+
 POST /caps → / body {userid, description, categoryid,dueDate,amount}
