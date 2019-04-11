@@ -1,3 +1,5 @@
+https://docs.google.com/spreadsheets/d/1T4lxO5qxBDubpQov-PL11t8UwWPkkhQTQt_slNi_QRY/edit#gid=0
+
 METHOD / Path / REQ  / RESPONSE 
 
 GET /login → // → res. Signup.handlebars
@@ -24,7 +26,5 @@ PUT /bills/delete → event id, body {activeFlag - false}/ → JSON true/false
 ## To be discussed:
 
 GET /caps → / user id/ →  budget.handlebars, JSON {categoryid, catName, catCap, calc-spend-for-month})
-
-GET /caps/id -- need to pull every event per categoryid
 
 POST /caps → / body {userid, description, categoryid,dueDate,amount}
